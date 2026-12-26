@@ -14,15 +14,11 @@
     "checkpoint_version": 2,
     "reserved_at": "2026-12-26T13:00:30.692882+00:00",
     "part_message_ids": [
-      148
+      148,
+      149
     ],
     "photo_message_id": 147,
-    "last_confirmed_at": "2026-12-26T13:00:37.856999+00:00",
-    "in_flight": {
-      "kind": "part",
-      "index": 1,
-      "started_at": "2026-12-26T13:03:37.857116+00:00"
-    }
+    "last_confirmed_at": "2026-12-26T13:03:39.932222+00:00"
   },
   "last_message_id": 146,
   "published_stories": [
