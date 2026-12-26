@@ -554,6 +554,11 @@
       "at": "2026-12-26T18:29:18.092065+00:00",
       "action": "rebuild",
       "result": "reserved"
+    },
+    {
+      "at": "2026-12-26T18:29:21.333235+00:00",
+      "action": "rebuild",
+      "result": "dispatched"
     }
   ],
   "lastRepairAt": "2026-12-26T18:29:18.092052+00:00"
